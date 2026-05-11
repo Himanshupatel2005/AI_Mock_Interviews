@@ -1,0 +1,30 @@
+question,answer,score
+Tell me about yourself,I am a BTech student passionate about AI and problem solving,0.9
+Tell me about yourself,I like watching movies,0.3
+Tell me about yourself,I am hardworking and quick learner,0.8
+Tell me about yourself,I don't know,0.1
+
+What is Python,Python is a programming language used in web and AI,0.95
+What is Python,It is a snake,0.1
+What is Python,Python is used for coding,0.7
+What is Python,I have not studied it,0.2
+
+What is Machine Learning,Machine learning is a subset of AI that learns from data,0.95
+What is Machine Learning,It is robots,0.2
+What is Machine Learning,It learns patterns from data,0.85
+What is Machine Learning,I don't know,0.1
+
+Why should we hire you,I have strong problem solving skills and I am dedicated,0.9
+Why should we hire you,Because I need a job,0.3
+Why should we hire you,I am hardworking and adaptable,0.85
+Why should we hire you,No reason,0.1
+
+What are your strengths,I am quick learner and good at teamwork,0.9
+What are your strengths,I don't have any,0.1
+What are your strengths,I am dedicated and focused,0.85
+What are your strengths,I like sleeping,0.2
+
+What is AI,AI is simulation of human intelligence in machines,0.95
+What is AI,Robots,0.3
+What is AI,Artificial intelligence makes machines smart,0.85
+What is AI,I don't know,0.1
